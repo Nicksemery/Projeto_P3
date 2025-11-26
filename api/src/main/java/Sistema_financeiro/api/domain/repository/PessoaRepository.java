@@ -1,0 +1,10 @@
+package Sistema_financeiro.api.domain.repository;
+
+import Sistema_financeiro.api.domain.entity.Pessoa;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface PessoaRepository extends JpaRepository<Pessoa, Long> {
+    Page<Pessoa> findByAtivoTrue(Pageable pageable);
+}

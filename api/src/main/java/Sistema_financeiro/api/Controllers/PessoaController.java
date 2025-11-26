@@ -1,6 +1,11 @@
 package Sistema_financeiro.api.Controllers;
 
-import Sistema_financeiro.api.domain.Pessoa.*;
+import Sistema_financeiro.api.domain.dto.request.pessoa.DadosAtualizarPessoa;
+import Sistema_financeiro.api.domain.dto.request.pessoa.DadosCadastroPessoa;
+import Sistema_financeiro.api.domain.dto.response.pessoa.DadosDetalhamentoPessoa;
+import Sistema_financeiro.api.domain.dto.response.pessoa.DadosListagemPessoa;
+import Sistema_financeiro.api.domain.entity.Pessoa;
+import Sistema_financeiro.api.domain.repository.PessoaRepository;
 import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

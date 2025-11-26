@@ -1,6 +1,11 @@
 package Sistema_financeiro.api.Controllers;
 
-import Sistema_financeiro.api.domain.Lançamentos.Categoria.*;
+import Sistema_financeiro.api.domain.dto.request.categoria.DadosAtualizarCategoria;
+import Sistema_financeiro.api.domain.dto.request.categoria.DadosCadastroCategoria;
+import Sistema_financeiro.api.domain.dto.response.categoria.DadosDetalhamentosCategoria;
+import Sistema_financeiro.api.domain.dto.response.categoria.DadosListagemCategoria;
+import Sistema_financeiro.api.domain.entity.Categoria;
+import Sistema_financeiro.api.domain.repository.CategoriaRepository;
 import jakarta.transaction.Transactional;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -10,8 +15,6 @@ import org.springframework.data.web.PageableDefault;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.util.UriComponentsBuilder;
-
-import java.util.List;
 
 @RestController
 @RequestMapping("categoria")
